@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "analysisOf": "Perfil de productor estilo BeatStars — captura 'Frontefin Beatz'",
+    "siteName": "Frontefin Beatz",
+    "pageType": "Beat Store / Landing de productor musical",
+    "layoutModel": "3 zonas fijas — Sidebar (izq, fija) + Contenido principal (centro, scrollable) + Reproductor (abajo, fijo, ancho completo)",
+    "themeMode": "dark"
+  },
+
+  "colorPalette": {
+    "bgBase":        { "hex": "#0A0A0A", "uso": "Fondo general — sidebar, contenido, reproductor" },
+    "surface":       { "hex": "#141414", "uso": "Tarjetas, botón Message, chips, thumbnail del reproductor" },
+    "surfaceRaised": { "hex": "#1C1C1E", "uso": "Botones de icono, hover de tarjetas y pills" },
+    "borderSubtle":  { "hex": "#242426", "uso": "Divisores del sidebar, bordes de tarjeta" },
+    "borderStrong":  { "hex": "#333336", "uso": "Borde del botón Message y de los pills" },
+    "accentBlue":    { "hex": "#2E7DF7", "uso": "Botón Follow, enlaces 'Show all', borde de precio, badge de logro, botón de precio del reproductor" },
+    "accentBlueDim": { "hex": "#1B4E9E", "uso": "Estados hover/active del azul" },
+    "textPrimary":   { "hex": "#FFFFFF", "uso": "Nombre, títulos de pista, precios, hora" },
+    "textSecondary": { "hex": "#9A9A9E", "uso": "Subtítulos del reproductor, stats numéricas" },
+    "textMuted":     { "hex": "#6B6B70", "uso": "Labels de sección: Stats, Achievements, Products, Find me on" },
+    "favoriteRed":   { "hex": "#EF4444", "uso": "Corazón activo/favorito" }
+  },
+
+  "typography": {
+    "display": "Space Grotesk (700/600) — nombre de artista, títulos de sección, títulos de tarjeta",
+    "body": "Inter (400/500/600) — stats, labels, botones, subtítulos",
+    "scale": {
+      "profileName": "20px / 700",
+      "sectionTitle": "22px / 700",
+      "cardTitle": "14px / 700 (uppercase, letter-spacing 0.02em)",
+      "price": "13px / 600",
+      "sidebarLabel": "11px / 600 (uppercase, letter-spacing 0.08em)",
+      "playerTitle": "14px / 700",
+      "playerSubtitle": "12px / 500"
+    }
+  },
+
+  "shapes": {
+    "cardImage": "radio 14px, relación de aspecto 1:1 (cuadrado)",
+    "buttonPill": "radio 999px (Follow, chips de Products)",
+    "buttonRounded": "radio 10px (Message, precio, descarga, botón de precio del reproductor)",
+    "avatarLogo": "círculo perfecto, 72px diámetro",
+    "iconButtonCircle": "círculo, 34-36px diámetro (flechas de carrusel, kebab, iconos del reproductor)",
+    "playerBar": "rectángulo ancho completo, alto ~92px, borde superior 1px solid borderSubtle"
+  },
+
+  "zones": {
+    "sidebar": {
+      "posicion": "fija, izquierda, alto completo de viewport",
+      "ancho": "272px",
+      "subzonas": [
+        {
+          "nombre": "top-bar",
+          "contenido": "botón kebab (···) alineado a la derecha, arriba de todo"
+        },
+        {
+          "nombre": "profile-header",
+          "contenido": "avatar circular con logo/monograma → nombre en negrita centrado → fila de 2 botones (Follow relleno azul + Message contorno oscuro)"
+        },
+        {
+          "nombre": "stats",
+          "contenido": "label 'Stats' + 3 filas label-valor: Followers 2, Plays 500, Tracks 11 (label izquierda gris, valor derecha blanco)"
+        },
+        {
+          "nombre": "achievements",
+          "contenido": "label 'Achievements' + insignia circular azul con ícono (cohete)"
+        },
+        {
+          "nombre": "products",
+          "contenido": "label 'Products' + 2 chips/pills: '11 Tracks', '1 Playlist'"
+        },
+        {
+          "nombre": "social-links",
+          "contenido": "label 'Find me on' + lista vertical: YouTube, TikTok, Instagram (ícono + nombre, cada uno es un link)"
+        }
+      ]
+    },
+
+    "mainContent": {
+      "posicion": "a la derecha del sidebar, scroll vertical propio",
+      "secciones": [
+        {
+          "id": "popular",
+          "titulo": "Popular",
+          "header": "título grande a la izquierda + 'Show all' (link azul) y flechas ‹ › de carrusel a la derecha",
+          "grid": "4 columnas en desktop, tarjetas cuadradas con gap ~20px",
+          "tarjetas": [
+            { "titulo": "CANCERBERO", "estiloPortada": "gradiente gris/negro, motivo piramidal, ícono play centrado" },
+            { "titulo": "FUNNY",      "estiloPortada": "gradiente azul, texto grande" },
+            { "titulo": "LOVE",       "estiloPortada": "gradiente rojo/rosa, brillo radial" },
+            { "titulo": "PSY",        "estiloPortada": "gradiente púrpura, texto grande" }
+          ]
+        },
+        {
+          "id": "tracks",
+          "titulo": "Tracks",
+          "header": "misma estructura que 'Popular'",
+          "grid": "4 columnas en desktop",
+          "tarjetas": [
+            { "titulo": "NOMBRE",     "estiloPortada": "gradiente ciudad nocturna, tonos teal/naranja" },
+            { "titulo": "JAZZ",       "estiloPortada": "gradiente gris vintage/sepia" },
+            { "titulo": "CANCERBERO", "estiloPortada": "igual a la de Popular", "extra": "ícono de favorito (♥) activo en esquina sup. derecha + play overlay — es la pista sonando actualmente" },
+            { "titulo": "POLICE",     "estiloPortada": "gradiente neón rosa/azul" }
+          ]
+        }
+      ],
+      "anatomiaTarjeta": {
+        "1_imagen": "cuadrada, radio 14px, título grande superpuesto como parte del arte",
+        "2_overlayPlay": "círculo semitransparente + triángulo blanco, centrado, aparece en hover",
+        "3_favoritoOpcional": "círculo pequeño esquina superior derecha con ícono de corazón",
+        "4_tituloDebajo": "texto en negrita, blanco, mayúsculas, alineado a la izquierda",
+        "5_filaAcciones": "botón de precio (flex-grow) + botón de descarga (ícono solo, ancho fijo)"
+      }
+    },
+
+    "player": {
+      "posicion": "fijo, abajo, ancho completo (incluye el ancho del sidebar)",
+      "alto": "92px",
+      "filas": [
+        {
+          "nombre": "progress-row",
+          "contenido": "tiempo actual (0:01) a la izquierda + barra de progreso delgada ancho completo + tiempo total (2:30) a la derecha"
+        },
+        {
+          "nombre": "main-row",
+          "columnas": {
+            "izquierda": "miniatura cuadrada pequeña + título de pista (negrita) + subtítulo gris 'Artista • BPM • plays'",
+            "centro": "favorito, anterior, play/pausa (botón blanco prominente), siguiente, cola/lista",
+            "derecha": "Edit (ícono+texto), Loop (ícono+texto), Lyrics (ícono+texto), volumen, más (···), botón de precio relleno azul con ícono de bolsa"
+          }
+        }
+      ]
+    }
+  },
+
+  "formaDePago": {
+    "descripcion": "No es un checkout real — es un botón de precio (call-to-action) que representa el punto de compra de la licencia del beat",
+    "variantes": [
+      {
+        "contexto": "dentro de cada tarjeta",
+        "estilo": "fondo oscuro, borde azul 1.5px, radio 10px, ícono de bolsa + '$19.99', ocupa la mayor parte del ancho de la tarjeta",
+        "vecino": "botón cuadrado solo-ícono (descarga), mismo alto, borde gris sutil"
+      },
+      {
+        "contexto": "reproductor inferior",
+        "estilo": "fondo azul sólido (relleno, no contorno), texto blanco, ícono de bolsa + '$19.99', esquina derecha del todo"
+      }
+    ],
+    "notaImplementacion": "En el sitio generado, el botón muestra una notificación (toast) al hacer clic — punto donde se debe conectar una pasarela real (Stripe/PayPal) o un flujo de contacto (WhatsApp) para cerrar la venta."
+  },
+
+  "logos": {
+    "avatar": "monograma circular negro con letra estilizada (marca del productor)",
+    "iconosSociales": "YouTube (rectángulo redondeado + play), TikTok (nota musical estilizada), Instagram (cámara/cuadro redondeado)",
+    "iconografiaGeneral": "set de íconos lineales (stroke), estilo consistente, 20-24px"
+  }
+}

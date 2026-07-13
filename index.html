@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frontefin Beatz — Beat Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Header móvil (solo visible <1024px) ===== -->
+<header class="mobile-header">
+  <button class="icon-btn" id="hamburgerBtn" aria-label="Abrir menú">
+    <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <span class="mobile-logo">Frontefin Beatz</span>
+  <span class="mobile-spacer"></span>
+</header>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<div class="app-shell">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-topbar">
+      <button class="icon-btn icon-btn--ghost" aria-label="Más opciones">
+        <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+      </button>
+    </div>
+
+    <div class="profile-block">
+      <div class="avatar">
+        <svg viewBox="0 0 48 48" class="avatar-mark"><path d="M14 12h20v6H20v6h11v6H20v10h-6z"/></svg>
+      </div>
+      <h1 class="profile-name">Frontefin Beatz</h1>
+      <div class="profile-actions">
+        <button class="btn btn-primary" id="followBtn">
+          <svg viewBox="0 0 24 24" id="followIcon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <span id="followLabel">Follow</span>
+        </button>
+        <button class="btn btn-secondary" id="messageBtn">Message</button>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <span class="sidebar-label">Stats</span>
+      <div class="stat-row"><span>Followers</span><span>2</span></div>
+      <div class="stat-row"><span>Plays</span><span>500</span></div>
+      <div class="stat-row"><span>Tracks</span><span>11</span></div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="sidebar-section">
+      <span class="sidebar-label">Achievements</span>
+      <div class="achievement-row">
+        <div class="achievement-badge" title="Rising Producer">
+          <svg viewBox="0 0 24 24"><path d="M12 2c2.5 2.2 4 5.3 4 8.7 0 2-.6 3.8-1.6 5.3L12 22l-2.4-6c-1-1.5-1.6-3.3-1.6-5.3C8 7.3 9.5 4.2 12 2z"/><circle cx="12" cy="10" r="1.8"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="sidebar-section">
+      <span class="sidebar-label">Products</span>
+      <div class="pill-row">
+        <span class="pill">11 Tracks</span>
+        <span class="pill">1 Playlist</span>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="sidebar-section">
+      <span class="sidebar-label">Find me on</span>
+      <div class="social-links">
+        <!-- TODO: reemplaza href="#" por tus perfiles reales -->
+        <a href="#" class="social-link">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M22 12c0-1.7-.2-2.9-.4-3.7-.3-1-1-1.7-2-2C17.8 6 12 6 12 6s-5.8 0-7.6.3c-1 .3-1.7 1-2 2C2.2 9.1 2 10.3 2 12s.2 2.9.4 3.7c.3 1 1 1.7 2 2C6.2 18 12 18 12 18s5.8 0 7.6-.3c1-.3 1.7-1 2-2 .2-.8.4-2 .4-3.7zM10 15V9l5.2 3-5.2 3z"/></svg>
+          <span>YouTube</span>
+        </a>
+        <a href="#" class="social-link">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M16.6 5.8c-1-1-1.5-2.3-1.5-3.8h-3.4v13.6c0 1.7-1.4 3.1-3.1 3.1-1.7 0-3.1-1.4-3.1-3.1 0-1.7 1.4-3.1 3.1-3.1.3 0 .6 0 .9.1V9.2c-.3 0-.6-.1-.9-.1-3.6 0-6.5 2.9-6.5 6.5S5 22.1 8.6 22.1s6.5-2.9 6.5-6.5V9c1.4 1 3.1 1.6 4.9 1.6V7.2c-1.1 0-2.2-.5-3.4-1.4z"/></svg>
+          <span>TikTok</span>
+        </a>
+        <a href="#" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main class="main-content">
+
+    <section class="track-section">
+      <div class="section-header">
+        <h2>Popular</h2>
+        <div class="section-controls">
+          <a href="#" class="show-all">Show all</a>
+          <button class="icon-btn icon-btn--ghost carousel-btn" data-target="popularGrid" data-dir="-1" aria-label="Anterior">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="icon-btn icon-btn--ghost carousel-btn" data-target="popularGrid" data-dir="1" aria-label="Siguiente">
+            <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="popularGrid">
+        <article class="track-card" data-title="CANCERBERO" data-sub="Frontefin Beatz • 90 BPM • 208 plays">
+          <div class="card-cover cover--cancerbero">
+            <svg class="cover-motif" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="50,15 85,85 15,85"/></svg>
+            <span class="cover-title">CANCERBERO</span>
+            <button class="play-overlay" aria-label="Reproducir CANCERBERO">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+            </button>
+          </div>
+          <h3 class="card-title">CANCERBERO</h3>
+          <div class="card-actions">
+            <button class="btn btn-price" data-price="19.99">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              <span>$19.99</span>
+            </button>
+            <button class="btn btn-icon-only" aria-label="Descargar">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="4" y1="21" x2="20" y2="21"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="track-card" data-title="FUNNY" data-sub="Frontefin Beatz • 96 BPM • 140 plays">
+          <div class="card-cover cover--funny">
+            <span class="cover-title">FUNNY</span>
+            <button class="play-overlay" aria-label="Reproducir FUNNY">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+            </button>
+          </div>
+          <h3 class="card-title">FUNNY</h3>
+          <div class="card-actions">
+            <button class="btn btn-price" data-price="19.99">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              <span>$19.99</span>
+            </button>
+            <button class="btn btn-icon-only" aria-label="Descargar">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="4" y1="21" x2="20" y2="21"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="track-card" data-title="LOVE" data-sub="Frontefin Beatz • 78 BPM • 96 plays">
+          <div class="card-cover cover--love">
+            <span class="cover-title">LOVE</span>
+            <button class="play-overlay" aria-label="Reproducir LOVE">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+            </button>
+          </div>
+          <h3 class="card-title">LOVE</h3>
+          <div class="card-actions">
+            <button class="btn btn-price" data-price="19.99">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              <span>$19.99</span>
+            </button>
+            <button class="btn btn-icon-only" aria-label="Descargar">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="4" y1="21" x2="20" y2="21"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="track-card" data-title="PSY" data-sub="Frontefin Beatz • 140 BPM • 112 plays">
+          <div class="card-cover cover--psy">
+            <span class="cover-title">PSY</span>
+            <button class="play-overlay" aria-label="Reproducir PSY">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+            </button>
+          </div>
+          <h3 class="card-title">PSY</h3>
+          <div class="card-actions">
+            <button class="btn btn-price" data-price="19.99">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              <span>$19.99</span>
+            </button>
+            <button class="btn btn-icon-only" aria-label="Descargar">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="4" y1="21" x2="20" y2="21"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="track-section">
+      <div class="section-header">
+        <h2>Tracks</h2>
+        <div class="section-controls">
+          <a href="#" class="show-all">Show all</a>
+          <button class="icon-btn icon-btn--ghost carousel-btn" data-target="tracksGrid" data-dir="-1" aria-label="Anterior">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="icon-btn icon-btn--ghost carousel-btn" data-target="tracksGrid" data-dir="1" aria-label="Siguiente">
+            <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="tracksGrid">
+        <article class="track-card" data-title="NOMBRE" data-sub="Frontefin Beatz • 100 BPM • 64 plays">
+          <div class="card-cover cover--nombre">
+            <span class="cover-title">NOMBRE</span>
+            <button class="play-overlay" aria-label="Reproducir NOMBRE">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+            </button>
+          </div>
+          <h3 class="card-title">NOMBRE</h3>
+          <div class="card-actions">
+            <button class="btn btn-price" data-price="19.99">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              <span>$19.99</span>
+            </button>
+            <button class="btn btn-icon-only" aria-label="Descargar">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="4" y1="21" x2="20" y2="21"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="track-card" data-title="JAZZ" data-sub="Frontefin Beatz • 85 BPM • 51 plays">
+          <div class="card-cover cover--jazz">
+            <span class="cover-title">JAZZ</span>
+            <button class="play-overlay" aria-label="Reproducir JAZZ">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+            </button>
+          </div>
+          <h3 class="card-title">JAZZ</h3>
+          <div class="card-actions">
+            <button class="btn btn-price" data-price="19.99">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              <span>$19.99</span>
+            </button>
+            <button class="btn btn-icon-only" aria-label="Descargar">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="4" y1="21" x2="20" y2="21"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="track-card" data-title="CANCERBERO" data-sub="Frontefin Beatz • 90 BPM • 208 plays">
+          <div class="card-cover cover--cancerbero">
+            <svg class="cover-motif" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="50,15 85,85 15,85"/></svg>
+            <span class="cover-title">CANCERBERO</span>
+            <button class="fav-btn fav-btn--active" aria-label="Quitar de favoritos">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9C.8 8.4 2 5 5.3 4.3 7.6 3.8 9.8 5 12 7.5 14.2 5 16.4 3.8 18.7 4.3 22 5 23.2 8.4 21.5 12 19 16.5 12 21 12 21z"/></svg>
+            </button>
+            <button class="play-overlay" aria-label="Reproducir CANCERBERO">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+            </button>
+          </div>
+          <h3 class="card-title">CANCERBERO</h3>
+          <div class="card-actions">
+            <button class="btn btn-price" data-price="19.99">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              <span>$19.99</span>
+            </button>
+            <button class="btn btn-icon-only" aria-label="Descargar">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="4" y1="21" x2="20" y2="21"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="track-card" data-title="POLICE" data-sub="Frontefin Beatz • 128 BPM • 73 plays">
+          <div class="card-cover cover--police">
+            <span class="cover-title">POLICE</span>
+            <button class="play-overlay" aria-label="Reproducir POLICE">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+            </button>
+          </div>
+          <h3 class="card-title">POLICE</h3>
+          <div class="card-actions">
+            <button class="btn btn-price" data-price="19.99">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              <span>$19.99</span>
+            </button>
+            <button class="btn btn-icon-only" aria-label="Descargar">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="4" y1="21" x2="20" y2="21"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="content-spacer"></div>
+  </main>
+</div>
+
+<!-- ===== REPRODUCTOR FIJO ===== -->
+<footer class="player">
+  <div class="progress-row">
+    <span class="time-label" id="timeCurrent">0:00</span>
+    <div class="progress-track" id="progressTrack">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <span class="time-label" id="timeTotal">2:30</span>
+  </div>
+
+  <div class="player-main">
+    <div class="player-left">
+      <div class="player-thumb" id="playerThumb"></div>
+      <div class="player-meta">
+        <span class="player-title" id="playerTitle">CANCERBERO</span>
+        <span class="player-sub" id="playerSub">Frontefin Beatz • 90 BPM • 208 plays</span>
+      </div>
+    </div>
+
+    <div class="player-center">
+      <button class="icon-btn icon-btn--ghost" id="playerFavBtn" aria-label="Favorito">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9C.8 8.4 2 5 5.3 4.3 7.6 3.8 9.8 5 12 7.5 14.2 5 16.4 3.8 18.7 4.3 22 5 23.2 8.4 21.5 12 19 16.5 12 21 12 21z"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--ghost" id="prevBtn" aria-label="Anterior">
+        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="19,5 19,19 9,12"/><rect x="5" y="5" width="2.5" height="14"/></svg>
+      </button>
+      <button class="icon-btn play-btn" id="playBtn" aria-label="Reproducir/Pausar">
+        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" id="playIcon"><polygon points="7,4 20,12 7,20"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--ghost" id="nextBtn" aria-label="Siguiente">
+        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="5,5 5,19 15,12"/><rect x="16.5" y="5" width="2.5" height="14"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--ghost" id="queueBtn" aria-label="Cola de reproducción">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="14" y2="6"/><line x1="4" y1="12" x2="14" y2="12"/><line x1="4" y1="18" x2="10" y2="18"/><polygon points="18,9 18,17 24,13" fill="currentColor" stroke="none"/></svg>
+      </button>
+    </div>
+
+    <div class="player-right">
+      <button class="text-icon-btn">
+        <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>
+        <span>Edit</span>
+      </button>
+      <button class="text-icon-btn" id="loopBtn">
+        <svg viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+        <span>Loop</span>
+      </button>
+      <button class="text-icon-btn">
+        <svg viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 10h16"/><path d="M4 15h10"/></svg>
+        <span>Lyrics</span>
+      </button>
+      <button class="icon-btn icon-btn--ghost player-secondary" aria-label="Volumen">
+        <svg viewBox="0 0 24 24"><polygon points="4,9 8,9 12,5 12,19 8,15 4,15" fill="currentColor" stroke="none"/><path d="M16 8a5 5 0 0 1 0 8"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--ghost player-secondary" aria-label="Más opciones">
+        <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+      </button>
+      <button class="btn btn-price btn-price--filled" data-price="19.99">
+        <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span>$19.99</span>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
